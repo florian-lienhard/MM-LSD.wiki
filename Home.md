@@ -6,7 +6,7 @@ In MM-LSD folder, run:<br/>
 _python MM-LSD.py yourtarget_<br/>
 
 All code is written in Python, no need to compile. Clone repository and check whether everything works: _python MM-LSD.py Sun_.<br/>
-This code was tested on HARPS-N spectra.<br/>
+This code was tested on HARPS-N spectra using Ubuntu 18.<br/>
 You need RASSINE installed on your system (also check requirements.txt).
 
 ## Recipe:
