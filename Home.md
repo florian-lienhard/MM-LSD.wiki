@@ -14,7 +14,7 @@ You need RASSINE installed on your system (also check requirements.txt).
 * Check input.py for folder structure and inputs.
 * Save S2D (echelle order spectra), S1D (merged to 1D), CCF files to ./data/yourtarget (you can change this in the input.py file).<br/>
 * Get VALD3 file containing spectral line data for your target (go to http://vald.astro.uu.se/, create profile, extract stellar with your stellar parameters). Call this file yourtarget.txt and save it in ./VALD_files. If no star-specific VALD3 is provided, the given VALD3 file for the Sun is used.
-* Only once: set spectrum_name to cwd+'/spectra_library/stars/spec_toreduce.csv' in Rassine_config.py. Set feedback to False. Set par_stretching to 'auto_0.5'.
+* Only once: set spectrum_name to cwd+'/spectra_library/stars/spec_toreduce.csv' in Rassine_config.py. Set feedback to False. Set par_stretching to 'auto_0.5' (other options might be more suitable for your spectra).
 * Optional: Save telluric transmission files in ./tellurics_fits (check ./helper_functions/classes.py: get_tapas_transmittance function for format).
 
 * Run _python3 MM-LSD.py yourtarget_ in MM-LSD folder.
